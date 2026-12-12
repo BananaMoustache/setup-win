@@ -44,6 +44,14 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /nores
  
 ### 3. Update WSL dan install Kali
  
+Saya mengunduh installer WSL (`.msi`) langsung dari repo resminya, lalu menjalankannya:
+ 
+1. Buka [rilis terbaru microsoft/WSL](https://github.com/microsoft/WSL/releases/latest).
+2. Di bagian **Assets**, unduh file `.x64.msi` (untuk prosesor ARM: `.arm64.msi`).
+3. Klik dua kali file tersebut dan ikuti installernya.
+ 
+Setelah itu, jalankan di PowerShell admin:
+ 
 ```powershell
 wsl --update --web-download
 wsl --shutdown
